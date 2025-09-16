@@ -1,5 +1,8 @@
 # LocalGal Screenshots
 
+## Gif
+![gif](./img/localgal_v0.0.2.gif)
+
 ## Index / Gallery Browse Page
 ![Index / Gallery Browse Page](./img/screenshot_v0.0.2_browse.jpg)
 
