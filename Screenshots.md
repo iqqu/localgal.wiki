@@ -3,6 +3,9 @@
 ## Gif
 ![gif](./img/localgal_v0.0.2.gif)
 
+## Server Control GUI
+![Server Control GUI](./img/localgal_server_control_gui_v0.0.5.png)
+
 ## Index / Gallery Browse Page
 ![Index / Gallery Browse Page](./img/screenshot_v0.0.2_browse.jpg)
 
