@@ -1,17 +1,17 @@
 # LocalGal Screenshots
 
 ## Video
-![gif](./img/localgal_v0.0.6.gif)
+![gif](./img/localgal_v0.0.8.gif)
 
 ## Server Control GUI
-![Server Control GUI](./img/localgal_server_control_gui_v0.0.5.png)
+![Server Control GUI](./img/localgal_v0.0.8_server_control_gui.png)
 
 ## Index / Gallery Browse Page
-![Index / Gallery Browse Page](./img/screenshot_v0.0.2_browse.jpg)
+![Index / Gallery Browse Page](./img/localgal_v0.0.8_browse.jpg)
 
 ## Gallery Page
-![Gallery Page](./img/screenshot_v0.0.2_gallery.jpg)
+![Gallery Page](./img/localgal_v0.0.8_gallery.jpg)
 
 ## File Page
-![File Page](./img/screenshot_v0.0.2_file.jpg)
+![File Page](./img/localgal_v0.0.8_file.jpg)
 
